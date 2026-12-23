@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.cache/
+.gradio/
+*.log
+.DS_Store
+samples/*
+!samples/.gitkeep
+*.npz
+detected*.jpg
